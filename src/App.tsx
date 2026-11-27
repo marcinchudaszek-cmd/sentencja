@@ -3,6 +3,7 @@ import { NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-d
 import { motion } from 'motion/react'
 import { Aurora } from './components/Aurora'
 import { Icon, type IconName } from './components/Icon'
+import { UpdatePrompt } from './components/UpdatePrompt'
 import { useStore } from './lib/store'
 import { isNative, syncDailyNotification, tap } from './lib/native'
 import Home from './screens/Home'
@@ -161,6 +162,9 @@ export default function App() {
       </div>
 
       <MobileNav />
+
+      {/* Aktualizacja z Google Play + „Co nowego” */}
+      <UpdatePrompt />
     </div>
   )
 }

@@ -173,7 +173,7 @@ export default function SettingsScreen() {
             </span>
             <div>
               <div className="text-[14.5px] font-medium">Sentencja</div>
-              <div className="text-[11.5px] text-faint">wersja 1.0 · {isNative ? 'Android' : 'web'}</div>
+              <div className="text-[11.5px] text-faint">wersja {__APP_VERSION__} · {isNative ? 'Android' : 'web'}</div>
             </div>
           </div>
           <p className="mt-3 text-[13px] leading-relaxed text-muted">

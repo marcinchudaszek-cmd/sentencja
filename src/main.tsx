@@ -2,6 +2,8 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { HashRouter } from 'react-router-dom'
 import { MotionConfig } from 'motion/react'
+// Przed App: „Co nowego” musi sprawdzić pamięć, zanim magazyn cokolwiek zapisze
+import './lib/changelog'
 import App from './App'
 import './index.css'
 import { initNativeShell, isNative } from './lib/native'
